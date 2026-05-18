@@ -1,0 +1,21 @@
+body{ 
+    background-color: rgb(131, 21, 21);
+
+}
+
+
+
+ul {
+    align-items: center;
+}
+
+img {
+    width: 800px;
+    height: auto;
+}
+
+button {
+    width: 400px;
+    height: auto;
+    
+}
